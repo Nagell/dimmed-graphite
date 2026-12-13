@@ -67,7 +67,7 @@ Pairs well with [Python Rich Syntax](https://github.com/Nagell/python-rich-synta
 
 | Role | Color |
 | --- | --- |
-| Frame (bars, sidebars, tab strip) | `#141517` |
+| Frame (bars, sidebars, tab strip) | `#101114` |
 | Panels (chat, editor, terminal) | `#1b1c1f` |
 | Text | `#eaecef` |
 | Accent | `#ffcb6b` |
