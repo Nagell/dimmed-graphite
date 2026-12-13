@@ -363,7 +363,7 @@
         "string.quoted.docstring"
       ],
       "settings": {
-        "foreground": "#9aa78e",
+        "foreground": "#727a82",
         "fontStyle": "italic"
       }
     },
