@@ -192,7 +192,7 @@
         "entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "#C792EA"
+        "foreground": "#80CBC4"
       }
     },
     {
@@ -208,7 +208,6 @@
     {
       "scope": [
         "variable",
-        "support.variable",
         "variable.other"
       ],
       "settings": {
@@ -383,6 +382,15 @@
       ],
       "settings": {
         "foreground": "#FFCB6B"
+      }
+    },
+    {
+      "scope": [
+        "support.variable"
+      ],
+      "settings": {
+        "foreground": "#F07178",
+        "fontStyle": "italic"
       }
     }
   ]
