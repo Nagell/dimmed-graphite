@@ -6,7 +6,7 @@
     "background": "#1b1c1f",
     "cursor": "#6cb6ff",
     "selectionBackground": "#3a4350",
-    "black": "#2a2b2e",
+    "black": "#565a61",
     "red": "#ff7b72",
     "green": "#8ddb8c",
     "yellow": "#f2cc60",
@@ -21,6 +21,6 @@
     "brightBlue": "#96cbff",
     "brightMagenta": "#e2c5ff",
     "brightCyan": "#7fe3ea",
-    "brightWhite": "#eceff3"
+    "brightWhite": "#f7f8fa"
   }
 }

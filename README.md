@@ -18,7 +18,7 @@ Find **Dimmed Graphite** under Settings → Plugins, or install from the repo:
 orca plugin install https://github.com/Nagell/dimmed-graphite.git
 ```
 
-Then pick it in Settings → Appearance, as both the dark app theme **and** the dark editor theme (two separate settings). Leave the left sidebar on the default appearance: "Tinted" and "Match terminal" ignore the theme's colors.
+Then pick it in Settings → Appearance, as both the dark app theme **and** the dark editor theme (two separate settings). Leave the left sidebar appearance on Default: "Tinted" ignores the theme's colors, and so does picking "Match Terminal" as the app theme.
 
 ## Develop
 
