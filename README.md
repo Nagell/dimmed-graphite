@@ -68,10 +68,10 @@ Pairs well with [Python Rich Syntax](https://github.com/Nagell/python-rich-synta
 | Frame (bars, sidebars, tab strip) | `#141517` |
 | Panels (chat, editor, terminal) | `#1b1c1f` |
 | Text | `#eaecef` |
-| Accent | `#FFCB6B` |
+| Accent | `#ffcb6b` |
 | Inline code in chat | `#d9bc33` |
-| Keywords / strings / functions | `#C792EA` / `#C3E88D` / `#82AAFF` |
-| Types / numbers / operators | `#FFCB6B` / `#F78C6C` / `#89DDFF` |
+| Keywords / strings / functions | `#c792ea` / `#c3e88d` / `#82aaff` |
+| Types / numbers / operators | `#ffcb6b` / `#f78c6c` / `#89ddff` |
 | Comments | `#727a82`, italic |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
