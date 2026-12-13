@@ -47,6 +47,8 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
+![Cover](images/cover.jpg)
+
 A dark theme for [Orca](https://github.com/stablyai/orca) meant for long sessions: crisp colors, soft contrast and no glare.
 
 Most dark themes I tried ended up in one of two places - colors so pale that everything blends together, or a window frame stitched together from three slightly different greys that never quite match Orca's current layout. This one keeps it simple:

@@ -27,7 +27,21 @@
   "license": "MIT",
   "icon": "images/icon.png",
   "cover": {
-    "path": "images/cover.png",
-    "alt": "Dimmed Graphite: a Python file in the editor next to the palette of frame, panel, text, accent and code colors"
-  }
+    "path": "images/cover.jpg",
+    "alt": "Dimmed Graphite title next to an Orca editor in the theme, Python code in Material colors"
+  },
+  "screenshots": [
+    {
+      "path": "images/orca.jpg",
+      "alt": "Orca with Dimmed Graphite: chat, a Python file and the file tree on one graphite frame",
+      "caption": "Chat, editor and file tree on one frame color",
+      "theme": "dark"
+    },
+    {
+      "path": "images/palette.png",
+      "alt": "The palette: frame, panel, text and accent colors plus code colors with their hex values",
+      "caption": "The palette",
+      "theme": "dark"
+    }
+  ]
 }
