@@ -33,8 +33,8 @@
   "screenshots": [
     {
       "path": "images/orca.jpg",
-      "alt": "Orca with Dimmed Graphite: chat, a Python file and the file tree on one graphite frame",
-      "caption": "Chat, editor and file tree on one frame color",
+      "alt": "The whole Orca window in Dimmed Graphite: sidebar, chat, a Python file and the file tree",
+      "caption": "The whole window: sidebar, chat, editor and file tree",
       "theme": "dark"
     },
     {
