@@ -145,6 +145,7 @@
     },
     {
       "scope": [
+        "constant",
         "constant.numeric",
         "constant.language",
         "constant.character",
