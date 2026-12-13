@@ -1,0 +1,28 @@
+{
+  "manifestVersion": 2,
+  "id": "dimmed-graphite",
+  "name": "Dimmed Graphite",
+  "version": "1.0.0",
+  "description": "Neutral graphite dark theme: one color for the whole frame, soft contrast, Material code colors and an amber accent. Matching terminal theme included.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "dimmed-graphite-dark",
+        "title": "Dimmed Graphite",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "dimmed-graphite",
+        "title": "Dimmed Graphite",
+        "path": "terminal/dimmed-graphite.json"
+      }
+    ]
+  },
+  "license": "MIT"
+}
