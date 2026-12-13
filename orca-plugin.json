@@ -24,5 +24,10 @@
       }
     ]
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Dimmed Graphite: a Python file in the editor next to the palette of frame, panel, text, accent and code colors"
+  }
 }
