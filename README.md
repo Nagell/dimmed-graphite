@@ -49,7 +49,7 @@
 
 ![Cover](images/cover.jpg)
 
-A dark theme for [Orca](https://github.com/stablyai/orca) meant for long sessions: crisp colors, soft contrast and no glare.
+A dark theme for [Orca](https://github.com/stablyai/orca) meant for long sessions: crisp colors, soft contrast and no glare. Comes with a matching light variant, Dimmed Graphite Light.
 
 Most dark themes I tried ended up in one of two places - colors so pale that everything blends together, or a window frame stitched together from three slightly different greys that never quite match Orca's current layout. This one keeps it simple:
 
@@ -58,6 +58,7 @@ Most dark themes I tried ended up in one of two places - colors so pale that eve
 - **Material code colors**, mapped onto the token kinds Orca actually supports, so every rule in the theme takes effect.
 - **Amber accent** on buttons and focus rings, a lemon yellow for inline code in chat.
 - **Matching terminal theme**, optional.
+- **Light variant.** One soft grey for frame, chat, editor and terminal (Orca paints the chat with the frame color in light mode, so flat is the only way to keep them equal), raised cards for chat bubbles and code, and the same code colors darkened for a light background.
 
 Pairs well with [Python Rich Syntax](https://github.com/Nagell/python-rich-syntax): Orca's built-in Python highlighting can't tell a function from a variable, that plugin can, and this theme colors what it finds.
 
@@ -75,6 +76,20 @@ Pairs well with [Python Rich Syntax](https://github.com/Nagell/python-rich-synta
 | Keywords / strings / functions | `#c792ea` / `#c3e88d` / `#82aaff` |
 | Types / numbers / operators | `#ffcb6b` / `#f78c6c` / `#89ddff` |
 | Comments | `#727a82`, italic |
+
+Dimmed Graphite Light:
+
+| Role | Color |
+| --- | --- |
+| Frame, chat, editor and terminal | `#e9eaed` |
+| Menus and dialogs | `#eeeff1` |
+| Selected (active tab, hover) | `#e0e1e4` |
+| Text | `#26282d` |
+| Accent | `#f0b43c` |
+| Inline code in chat | `#725e00` |
+| Keywords / strings / functions | `#7446d6` / `#4f7d1c` / `#3a5fae` |
+| Types / numbers / operators | `#9a7000` / `#c94f1a` / `#1a7d88` |
+| Comments | `#767d85`, italic |
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -102,8 +117,8 @@ Pairs well with [Python Rich Syntax](https://github.com/Nagell/python-rich-synta
 
    On Windows with WSL, run it with the Windows `orca.exe`; Orca's CLI inside WSL can't install plugins.
 
-2. In Settings → Appearance, pick Dimmed Graphite as the dark app theme **and** as the dark editor theme. They are two separate settings; with only the app theme, files keep Orca's default editor colors.
-3. Optionally pick Dimmed Graphite as the terminal theme.
+2. In Settings → Appearance, pick Dimmed Graphite as the dark app theme **and** as the dark editor theme. They are two separate settings; with only the app theme, files keep Orca's default editor colors. For light mode, pick Dimmed Graphite Light in the light slots the same way.
+3. Optionally pick Dimmed Graphite (and Dimmed Graphite Light) as the terminal theme.
 4. Leave the left sidebar appearance on Default. "Tinted" ignores the theme's colors, and so does choosing "Match Terminal" as the app theme.
 
 ### Development
