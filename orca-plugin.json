@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "dimmed-graphite",
   "name": "Dimmed Graphite",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Neutral graphite theme for Orca, dark and light: one color for the whole frame, soft contrast, Material code colors and an amber accent. Matching terminal themes included.",
   "engines": {
     "orca": ">=1.4.246"
@@ -46,6 +46,12 @@
       "alt": "The whole Orca window in Dimmed Graphite: sidebar, chat, a Python file and the file tree",
       "caption": "The whole window: sidebar, chat, editor and file tree",
       "theme": "dark"
+    },
+    {
+      "path": "images/orca-light.jpg",
+      "alt": "The whole Orca window in Dimmed Graphite Light: sidebar, chat, a Python file and the file tree on one soft grey",
+      "caption": "Dimmed Graphite Light: one soft grey for frame, chat, editor and terminal",
+      "theme": "light"
     },
     {
       "path": "images/palette.png",
