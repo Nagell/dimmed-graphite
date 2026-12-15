@@ -85,7 +85,7 @@ Dimmed Graphite Light:
 | Menus and dialogs | `#eeeff1` |
 | Selected (active tab, hover) | `#e0e1e4` |
 | Text | `#26282d` |
-| Accent | `#f0b43c` |
+| Accent | `#8a5e00` |
 | Inline code in chat | `#725e00` |
 | Keywords / strings / functions | `#7446d6` / `#4f7d1c` / `#3a5fae` |
 | Types / numbers / operators | `#9a7000` / `#c94f1a` / `#1a7d88` |
