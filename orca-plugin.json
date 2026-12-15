@@ -2,7 +2,7 @@
   "manifestVersion": 2,
   "id": "dimmed-graphite",
   "name": "Dimmed Graphite",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Neutral graphite theme for Orca, dark and light: one color for the whole frame, soft contrast, Material code colors and an amber accent. Matching terminal themes included.",
   "engines": {
     "orca": ">=1.4.246"
